@@ -1,0 +1,6 @@
+.DS_Store
+# binaries you build while following along
+stats
+bytesize
+# the folder you create in lesson 1
+hello-go/
